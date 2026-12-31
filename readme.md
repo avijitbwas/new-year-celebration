@@ -1,24 +1,25 @@
 # New Year 2024 Celebration | Landing Page
 
-[🔗 Live Demo](https://avijitbwas.github.io/new-year-celebration)
+[Live Demo](https://avijitbwas.github.io/new-year-celebration)
 
 This is a **New Year 2024** celebration landing page where users can explore the event and **book their party**. Built using **HTML** and **CSS**, it’s fully responsive across all devices.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎆 Greeting banner to welcome 2024
-- 🎊 Discount offer details
-- 🌃 Midnight party welcome section
-- 📝 Detailed party information
-- 🛍️ Holiday sale and New Year gift section
-- 📬 Newsletter subscription
-- 🦶 Footer with essential links/info
-- ✅ Fully responsive layout for all devices
+- Greeting banner to welcome 2024
+- Discount offer details
+- Midnight party welcome section
+- Detailed party information
+- Holiday sale and New Year gift section
+- Newsletter subscription
+- Footer with essential links/info
+- Fully responsive layout for all devices
+
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **HTML5**
 - **CSS3**
@@ -26,7 +27,7 @@ This is a **New Year 2024** celebration landing page where users can explore the
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 new-year-celebration/
@@ -40,38 +41,50 @@ new-year-celebration/
 └── README.md               # Project documentation
 ```
 
-## 📸 Screenshots
+---
 
-### 🖼️ Banner Section
+## Screenshots
+
+### Banner Section
+
 ![Banner](./preview/hero.png)
 
+### Party Details
 
-### 🖼️ Party Details
-![Plans](./preview/party.png)
+![Party Details](./preview/party.png)
 
-### 🖼️ Full Preview
+### Full Preview
+
 ![Preview](./preview/preview.png)
 
 ---
 
-## 🚀 Run Locally
+## Run Locally
 
 To run this project on your machine:
 
-```bash
-git clone https://github.com/avijitbwas/new-year-celebration.git
-cd new-year-celebration
- ```
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/avijitbwas/new-year-celebration.git
+   cd new-year-celebration
+   ```
+2. **Open the project**
 
-🌐 Deployment
+   Open `index.html` in your browser.
+
+---
+
+## Deployment
+
 This project is deployed using GitHub Pages.
 
-Deploy in 3 steps:
-Push the project to GitHub
+### Deploy in 3 steps:
 
-Go to Settings > Pages
+1. Push the project to GitHub
+2. Go to **Settings > Pages**
+3. Select branch `main` and folder `/ (root)`, then click **Save**
 
-Select branch: main and folder: / (root) then click Save
+---
 
 # 👤 Author
 
@@ -80,7 +93,7 @@ Select branch: main and folder: / (root) then click Save
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
